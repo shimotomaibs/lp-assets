@@ -9,7 +9,8 @@
       "女性",
       "ブロガー",
       "PC"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/hero_happy_p.jpg"
   },
   "hero/hero_creator_p.jpg": {
     "role": "hero",
@@ -20,7 +21,8 @@
       "女性",
       "クリエイター",
       "コンテンツ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/hero_creator_p.jpg"
   },
   "hero/hero_working.jpg": {
     "role": "hero",
@@ -32,7 +34,8 @@
       "作業中",
       "PC",
       "前向き"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/hero_working.jpg"
   },
   "hero/hero_working_2.jpg": {
     "role": "hero",
@@ -43,7 +46,8 @@
       "作業中",
       "PC",
       "前向き"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/hero_working_2.jpg"
   },
   "hero/hero_cafe.jpg": {
     "role": "hero",
@@ -54,7 +58,8 @@
       "カフェ",
       "作業",
       "リラックス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/hero_cafe.jpg"
   },
   "hero/hero_creative.jpg": {
     "role": "hero",
@@ -65,7 +70,8 @@
       "クリエイティブ",
       "作業",
       "アイデア"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/hero_creative.jpg"
   },
   "hero/hero_home_office.jpg": {
     "role": "hero",
@@ -76,7 +82,8 @@
       "在宅",
       "ホームオフィス",
       "PC"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/hero_home_office.jpg"
   },
   "hero/hero_morning.jpg": {
     "role": "hero",
@@ -87,7 +94,8 @@
       "朝",
       "スッキリ",
       "清潔感"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/hero_morning.jpg"
   },
   "hero/hero_natural.jpg": {
     "role": "hero",
@@ -98,7 +106,8 @@
       "ナチュラル",
       "女性",
       "PC"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/hero_natural.jpg"
   },
   "pain/pain_frustrated_p.jpg": {
     "role": "pain",
@@ -110,7 +119,8 @@
       "男性",
       "PC前",
       "ストレス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/pain_frustrated_p.jpg"
   },
   "pain/pain_overwork_p.jpg": {
     "role": "pain",
@@ -122,7 +132,8 @@
       "疲労",
       "PC",
       "ストレス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/pain_overwork_p.jpg"
   },
   "pain/pain_frustrated.jpg": {
     "role": "pain",
@@ -133,7 +144,8 @@
       "困惑",
       "疲れ",
       "PC"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/pain_frustrated.jpg"
   },
   "pain/pain_frustrated_2.jpg": {
     "role": "pain",
@@ -144,7 +156,8 @@
       "困惑",
       "疲れ",
       "PC"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/pain_frustrated_2.jpg"
   },
   "pain/pain_frustrated_man.jpg": {
     "role": "pain",
@@ -155,7 +168,8 @@
       "困惑",
       "男性",
       "PC"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/pain_frustrated_man.jpg"
   },
   "pain/pain_burnout.jpg": {
     "role": "pain",
@@ -166,7 +180,8 @@
       "燃え尽き",
       "疲弊",
       "ストレス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/pain_burnout.jpg"
   },
   "pain/pain_overwhelmed.jpg": {
     "role": "pain",
@@ -177,7 +192,8 @@
       "圧倒",
       "ストレス",
       "多忙"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/pain_overwhelmed.jpg"
   },
   "pain/pain_tired_night.jpg": {
     "role": "pain",
@@ -188,7 +204,8 @@
       "夜間作業",
       "疲労",
       "残業"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/pain_tired_night.jpg"
   },
   "pain/pain_woman_stress.jpg": {
     "role": "pain",
@@ -199,7 +216,8 @@
       "ストレス",
       "女性",
       "悩み"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/pain_woman_stress.jpg"
   },
   "benefit/after_success_p.jpg": {
     "role": "benefit",
@@ -210,7 +228,8 @@
       "成功",
       "笑顔",
       "達成"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/after_success_p.jpg"
   },
   "benefit/after_success.jpg": {
     "role": "benefit",
@@ -221,7 +240,8 @@
       "成功",
       "笑顔",
       "達成"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/after_success.jpg"
   },
   "benefit/after_happy_woman.jpg": {
     "role": "benefit",
@@ -232,7 +252,8 @@
       "幸せ",
       "女性",
       "笑顔"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/after_happy_woman.jpg"
   },
   "benefit/after_relaxed_man.jpg": {
     "role": "benefit",
@@ -242,7 +263,8 @@
     "tags": [
       "リラックス",
       "男性"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/after_relaxed_man.jpg"
   },
   "benefit/after_smile.jpg": {
     "role": "benefit",
@@ -252,7 +274,8 @@
     "tags": [
       "笑顔",
       "満足"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/after_smile.jpg"
   },
   "benefit/after_celebrate.jpg": {
     "role": "benefit",
@@ -263,7 +286,8 @@
       "祝う",
       "達成",
       "笑顔"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/after_celebrate.jpg"
   },
   "benefit/life_freelancer.jpg": {
     "role": "benefit",
@@ -273,7 +297,8 @@
     "tags": [
       "フリーランス",
       "自由"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/life_freelancer.jpg"
   },
   "benefit/life_sidehustle.jpg": {
     "role": "benefit",
@@ -283,7 +308,8 @@
     "tags": [
       "副業",
       "在宅"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/life_sidehustle.jpg"
   },
   "benefit/life_desk_setup.jpg": {
     "role": "benefit",
@@ -293,7 +319,8 @@
     "tags": [
       "デスク",
       "整理整頓"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/life_desk_setup.jpg"
   },
   "solution/illust_ai.svg": {
     "role": "solution",
@@ -303,7 +330,8 @@
     "tags": [
       "AI",
       "人工知能"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_ai.svg"
   },
   "solution/illust_ai_px.png": {
     "role": "solution",
@@ -314,7 +342,8 @@
       "AI",
       "人工知能",
       "ロボット"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_ai_px.png"
   },
   "solution/illust_ai_brain.jpg": {
     "role": "solution",
@@ -325,7 +354,8 @@
       "AI",
       "脳",
       "思考"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_ai_brain.jpg"
   },
   "solution/illust_chatbot.png": {
     "role": "solution",
@@ -335,7 +365,8 @@
     "tags": [
       "チャットボット",
       "AI"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_chatbot.png"
   },
   "solution/illust_ml.png": {
     "role": "solution",
@@ -345,7 +376,8 @@
     "tags": [
       "機械学習",
       "AI"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_ml.png"
   },
   "solution/illust_robot.jpg": {
     "role": "solution",
@@ -355,7 +387,8 @@
     "tags": [
       "ロボット",
       "AI"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_robot.jpg"
   },
   "solution/illust_writing.svg": {
     "role": "solution",
@@ -365,7 +398,8 @@
     "tags": [
       "ライティング",
       "記事"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_writing.svg"
   },
   "solution/illust_writing_px.png": {
     "role": "solution",
@@ -375,7 +409,8 @@
     "tags": [
       "ライティング",
       "文章"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_writing_px.png"
   },
   "solution/illust_blog.png": {
     "role": "solution",
@@ -385,7 +420,8 @@
     "tags": [
       "ブログ",
       "記事作成"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_blog.png"
   },
   "solution/illust_copywriting.png": {
     "role": "solution",
@@ -394,7 +430,8 @@
     "description": "コピーライティングのイラスト",
     "tags": [
       "コピーライティング"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_copywriting.png"
   },
   "solution/illust_content.jpg": {
     "role": "solution",
@@ -404,7 +441,8 @@
     "tags": [
       "コンテンツ",
       "作成"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_content.jpg"
   },
   "solution/illust_document.png": {
     "role": "solution",
@@ -414,7 +452,8 @@
     "tags": [
       "文書",
       "ドキュメント"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_document.png"
   },
   "solution/illust_keyword.png": {
     "role": "solution",
@@ -424,7 +463,8 @@
     "tags": [
       "キーワード",
       "SEO"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_keyword.png"
   },
   "solution/illust_seo2.png": {
     "role": "solution",
@@ -434,7 +474,8 @@
     "tags": [
       "SEO",
       "検索"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_seo2.png"
   },
   "solution/illust_seo_px.png": {
     "role": "solution",
@@ -445,7 +486,8 @@
       "SEO",
       "検索",
       "上位"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_seo_px.png"
   },
   "solution/illust_online_biz.png": {
     "role": "solution",
@@ -455,7 +497,8 @@
     "tags": [
       "オンライン",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/illust_online_biz.png"
   },
   "benefit/illust_income.png": {
     "role": "benefit",
@@ -466,7 +509,8 @@
       "収入",
       "稼ぐ",
       "成果"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/illust_income.png"
   },
   "benefit/illust_goal.jpg": {
     "role": "benefit",
@@ -476,7 +520,8 @@
     "tags": [
       "目標達成",
       "ゴール"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/illust_goal.jpg"
   },
   "benefit/illust_rocket.jpg": {
     "role": "benefit",
@@ -487,7 +532,8 @@
       "成長",
       "スピード",
       "上昇"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/illust_rocket.jpg"
   },
   "benefit/illust_productivity.png": {
     "role": "benefit",
@@ -497,7 +543,8 @@
     "tags": [
       "生産性",
       "効率"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/illust_productivity.png"
   },
   "explanation/illust_checklist.png": {
     "role": "explanation",
@@ -507,7 +554,8 @@
     "tags": [
       "チェックリスト",
       "確認"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/illust_checklist.png"
   },
   "explanation/illust_time.svg": {
     "role": "explanation",
@@ -517,7 +565,8 @@
     "tags": [
       "時間",
       "効率化"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/illust_time.svg"
   },
   "explanation/illust_time_px.png": {
     "role": "explanation",
@@ -527,7 +576,8 @@
     "tags": [
       "時間",
       "速度"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/illust_time_px.png"
   },
   "explanation/illust_affiliate.png": {
     "role": "explanation",
@@ -537,7 +587,8 @@
     "tags": [
       "アフィリエイト",
       "図解"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/illust_affiliate.png"
   },
   "explanation/illust_analytics.png": {
     "role": "explanation",
@@ -547,7 +598,8 @@
     "tags": [
       "分析",
       "データ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/illust_analytics.png"
   },
   "explanation/arrow_16925.png": {
     "role": "explanation",
@@ -558,7 +610,8 @@
       "矢印",
       "方向",
       "上昇"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/arrow_16925.png"
   },
   "explanation/arrow_16931.png": {
     "role": "explanation",
@@ -569,7 +622,8 @@
       "矢印",
       "方向",
       "上昇"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/arrow_16931.png"
   },
   "explanation/arrow_16939.png": {
     "role": "explanation",
@@ -580,7 +634,8 @@
       "矢印",
       "方向",
       "上昇"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/arrow_16939.png"
   },
   "explanation/arrow_16953.png": {
     "role": "explanation",
@@ -591,7 +646,8 @@
       "矢印",
       "方向",
       "上昇"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/arrow_16953.png"
   },
   "explanation/arrow_17849.png": {
     "role": "explanation",
@@ -602,7 +658,8 @@
       "矢印",
       "方向",
       "上昇"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/arrow_17849.png"
   },
   "explanation/arrow_17890.png": {
     "role": "explanation",
@@ -613,7 +670,8 @@
       "矢印",
       "方向",
       "上昇"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/arrow_17890.png"
   },
   "solution/biz_27614.png": {
     "role": "solution",
@@ -623,7 +681,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_27614.png"
   },
   "solution/biz_27624.png": {
     "role": "solution",
@@ -633,7 +692,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_27624.png"
   },
   "solution/biz_27646.png": {
     "role": "solution",
@@ -643,7 +703,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_27646.png"
   },
   "solution/biz_27653.png": {
     "role": "solution",
@@ -653,7 +714,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_27653.png"
   },
   "solution/biz_27663.png": {
     "role": "solution",
@@ -663,7 +725,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_27663.png"
   },
   "solution/biz_27670.png": {
     "role": "solution",
@@ -673,7 +736,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_27670.png"
   },
   "solution/biz_pc_1_26756.png": {
     "role": "solution",
@@ -683,7 +747,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_pc_1_26756.png"
   },
   "solution/biz_pc_2_26745.png": {
     "role": "solution",
@@ -693,7 +758,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_pc_2_26745.png"
   },
   "solution/biz_pc_3_26735.png": {
     "role": "solution",
@@ -703,7 +769,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_pc_3_26735.png"
   },
   "solution/biz_pc_4_26725.png": {
     "role": "solution",
@@ -713,7 +780,8 @@
     "tags": [
       "ビジネス",
       "プロフェッショナル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/biz_pc_4_26725.png"
   },
   "explanation/check_15358.png": {
     "role": "explanation",
@@ -724,7 +792,8 @@
       "チェック",
       "確認",
       "リスト"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/check_15358.png"
   },
   "explanation/check_16860.png": {
     "role": "explanation",
@@ -735,7 +804,8 @@
       "チェック",
       "確認",
       "リスト"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/check_16860.png"
   },
   "explanation/check_16868.png": {
     "role": "explanation",
@@ -746,7 +816,8 @@
       "チェック",
       "確認",
       "リスト"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/check_16868.png"
   },
   "explanation/check_23427.png": {
     "role": "explanation",
@@ -757,7 +828,8 @@
       "チェック",
       "確認",
       "リスト"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/check_23427.png"
   },
   "explanation/check_23434.png": {
     "role": "explanation",
@@ -768,7 +840,8 @@
       "チェック",
       "確認",
       "リスト"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/check_23434.png"
   },
   "explanation/check_23502.png": {
     "role": "explanation",
@@ -779,7 +852,8 @@
       "チェック",
       "確認",
       "リスト"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/check_23502.png"
   },
   "explanation/flow_15820.png": {
     "role": "explanation",
@@ -789,7 +863,8 @@
     "tags": [
       "フロー",
       "プロセス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/flow_15820.png"
   },
   "explanation/flow_15841.png": {
     "role": "explanation",
@@ -799,7 +874,8 @@
     "tags": [
       "フロー",
       "プロセス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/flow_15841.png"
   },
   "social_proof/graph_16939.png": {
     "role": "social_proof",
@@ -810,7 +886,8 @@
       "グラフ",
       "実績",
       "データ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/graph_16939.png"
   },
   "social_proof/graph_16953.png": {
     "role": "social_proof",
@@ -821,7 +898,8 @@
       "グラフ",
       "実績",
       "データ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/graph_16953.png"
   },
   "social_proof/graph_17814.png": {
     "role": "social_proof",
@@ -832,7 +910,8 @@
       "グラフ",
       "実績",
       "データ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/graph_17814.png"
   },
   "social_proof/graph_17915.png": {
     "role": "social_proof",
@@ -843,7 +922,8 @@
       "グラフ",
       "実績",
       "データ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/graph_17915.png"
   },
   "social_proof/graph_20381.png": {
     "role": "social_proof",
@@ -854,7 +934,8 @@
       "グラフ",
       "実績",
       "データ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/graph_20381.png"
   },
   "social_proof/graph_20399.png": {
     "role": "social_proof",
@@ -865,7 +946,8 @@
       "グラフ",
       "実績",
       "データ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/graph_20399.png"
   },
   "explanation/hikaku_24996.png": {
     "role": "explanation",
@@ -875,7 +957,8 @@
     "tags": [
       "比較",
       "対比"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/hikaku_24996.png"
   },
   "explanation/hikaku_25011.png": {
     "role": "explanation",
@@ -885,7 +968,8 @@
     "tags": [
       "比較",
       "対比"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/hikaku_25011.png"
   },
   "explanation/hikaku_25017.png": {
     "role": "explanation",
@@ -895,7 +979,8 @@
     "tags": [
       "比較",
       "対比"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/hikaku_25017.png"
   },
   "explanation/hikaku_25024.png": {
     "role": "explanation",
@@ -905,7 +990,8 @@
     "tags": [
       "比較",
       "対比"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/hikaku_25024.png"
   },
   "explanation/hikaku_25030.png": {
     "role": "explanation",
@@ -915,7 +1001,8 @@
     "tags": [
       "比較",
       "対比"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/hikaku_25030.png"
   },
   "explanation/icon_27040.png": {
     "role": "explanation",
@@ -925,7 +1012,8 @@
     "tags": [
       "アイコン",
       "記号"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/icon_27040.png"
   },
   "explanation/icon_27047.png": {
     "role": "explanation",
@@ -935,7 +1023,8 @@
     "tags": [
       "アイコン",
       "記号"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/icon_27047.png"
   },
   "explanation/icon_27288.png": {
     "role": "explanation",
@@ -945,7 +1034,8 @@
     "tags": [
       "アイコン",
       "記号"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/icon_27288.png"
   },
   "explanation/icon_27315.png": {
     "role": "explanation",
@@ -955,7 +1045,8 @@
     "tags": [
       "アイコン",
       "記号"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/icon_27315.png"
   },
   "explanation/icon_27686.png": {
     "role": "explanation",
@@ -965,7 +1056,8 @@
     "tags": [
       "アイコン",
       "記号"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/icon_27686.png"
   },
   "explanation/icon_27812.png": {
     "role": "explanation",
@@ -975,7 +1067,8 @@
     "tags": [
       "アイコン",
       "記号"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/icon_27812.png"
   },
   "social_proof/money_16220.png": {
     "role": "social_proof",
@@ -986,7 +1079,8 @@
       "収益",
       "お金",
       "成果"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/money_16220.png"
   },
   "social_proof/money_16287.png": {
     "role": "social_proof",
@@ -997,7 +1091,8 @@
       "収益",
       "お金",
       "成果"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/money_16287.png"
   },
   "social_proof/money_18139.png": {
     "role": "social_proof",
@@ -1008,7 +1103,8 @@
       "収益",
       "お金",
       "成果"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/money_18139.png"
   },
   "social_proof/money_22608.png": {
     "role": "social_proof",
@@ -1019,7 +1115,8 @@
       "収益",
       "お金",
       "成果"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/money_22608.png"
   },
   "social_proof/money_23398.png": {
     "role": "social_proof",
@@ -1030,7 +1127,8 @@
       "収益",
       "お金",
       "成果"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/money_23398.png"
   },
   "social_proof/money_26959.png": {
     "role": "social_proof",
@@ -1041,7 +1139,8 @@
       "収益",
       "お金",
       "成果"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/money_26959.png"
   },
   "solution/person_27663.png": {
     "role": "solution",
@@ -1052,7 +1151,8 @@
       "お辞儀",
       "女性",
       "プロ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/person_27663.png"
   },
   "solution/person_27670.png": {
     "role": "solution",
@@ -1063,7 +1163,8 @@
       "お辞儀",
       "男性",
       "プロ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/person_27670.png"
   },
   "solution/person_27676.png": {
     "role": "solution",
@@ -1073,7 +1174,8 @@
     "tags": [
       "お辞儀",
       "作業員"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/person_27676.png"
   },
   "pain/person_27825.png": {
     "role": "pain",
@@ -1084,7 +1186,8 @@
       "考える",
       "男性",
       "無表情"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/person_27825.png"
   },
   "hero/person_27840.png": {
     "role": "hero",
@@ -1095,7 +1198,8 @@
       "笑顔",
       "男性",
       "明るい"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/person_27840.png"
   },
   "pain/person_27846.png": {
     "role": "pain",
@@ -1106,7 +1210,8 @@
       "悩み",
       "男性",
       "ストレス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/person_27846.png"
   },
   "explanation/point_13510.png": {
     "role": "explanation",
@@ -1116,7 +1221,8 @@
     "tags": [
       "ポイント",
       "重要"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/point_13510.png"
   },
   "explanation/point_13531.png": {
     "role": "explanation",
@@ -1126,7 +1232,8 @@
     "tags": [
       "ポイント",
       "重要"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/point_13531.png"
   },
   "explanation/point_13553.png": {
     "role": "explanation",
@@ -1136,7 +1243,8 @@
     "tags": [
       "ポイント",
       "重要"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/point_13553.png"
   },
   "explanation/point_13573.png": {
     "role": "explanation",
@@ -1146,7 +1254,8 @@
     "tags": [
       "ポイント",
       "重要"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/point_13573.png"
   },
   "explanation/point_14632.png": {
     "role": "explanation",
@@ -1156,7 +1265,8 @@
     "tags": [
       "ポイント",
       "重要"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/point_14632.png"
   },
   "explanation/point_22608.png": {
     "role": "explanation",
@@ -1166,7 +1276,8 @@
     "tags": [
       "ポイント",
       "重要"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/point_22608.png"
   },
   "hero/popular_10199.png": {
     "role": "hero",
@@ -1177,7 +1288,8 @@
       "女性",
       "表情",
       "豊か"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/popular_10199.png"
   },
   "benefit/popular_11324.png": {
     "role": "benefit",
@@ -1188,7 +1300,8 @@
       "応援",
       "ビジネス",
       "達成"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/popular_11324.png"
   },
   "benefit/popular_13710.png": {
     "role": "benefit",
@@ -1199,7 +1312,8 @@
       "家族",
       "笑顔",
       "幸福"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/popular_13710.png"
   },
   "solution/popular_17500.png": {
     "role": "solution",
@@ -1208,7 +1322,8 @@
     "description": "人気イラスト（ビジネス）",
     "tags": [
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/popular_17500.png"
   },
   "solution/popular_18225.png": {
     "role": "solution",
@@ -1217,7 +1332,8 @@
     "description": "人気イラスト（ビジネス2）",
     "tags": [
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/popular_18225.png"
   },
   "solution/popular_20036.png": {
     "role": "solution",
@@ -1226,7 +1342,8 @@
     "description": "人気イラスト（ビジネス3）",
     "tags": [
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/popular_20036.png"
   },
   "solution/popular_27539.png": {
     "role": "solution",
@@ -1236,7 +1353,8 @@
     "tags": [
       "ビジネス",
       "虫眼鏡"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/popular_27539.png"
   },
   "social_proof/popular_9780.png": {
     "role": "social_proof",
@@ -1247,7 +1365,8 @@
       "グラフ",
       "人物",
       "成長"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/popular_9780.png"
   },
   "benefit/pose_26521.png": {
     "role": "benefit",
@@ -1257,7 +1376,8 @@
     "tags": [
       "ガッツポーズ",
       "達成"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/pose_26521.png"
   },
   "benefit/pose_26527.png": {
     "role": "benefit",
@@ -1267,7 +1387,8 @@
     "tags": [
       "ガッツポーズ",
       "達成"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/pose_26527.png"
   },
   "benefit/pose_27579.png": {
     "role": "benefit",
@@ -1278,7 +1399,8 @@
       "元気",
       "前向き",
       "女性"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/pose_27579.png"
   },
   "solution/school_26786.png": {
     "role": "solution",
@@ -1289,7 +1411,8 @@
       "学習",
       "勉強",
       "スクール"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/school_26786.png"
   },
   "solution/school_26806.png": {
     "role": "solution",
@@ -1300,7 +1423,8 @@
       "学習",
       "勉強",
       "スクール"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/school_26806.png"
   },
   "solution/school_26813.png": {
     "role": "solution",
@@ -1311,7 +1435,8 @@
       "学習",
       "勉強",
       "スクール"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/school_26813.png"
   },
   "solution/school_27332.png": {
     "role": "solution",
@@ -1322,7 +1447,8 @@
       "学習",
       "勉強",
       "スクール"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/school_27332.png"
   },
   "solution/school_27340.png": {
     "role": "solution",
@@ -1333,7 +1459,8 @@
       "学習",
       "勉強",
       "スクール"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/school_27340.png"
   },
   "solution/school_27346.png": {
     "role": "solution",
@@ -1344,7 +1471,8 @@
       "学習",
       "勉強",
       "スクール"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/school_27346.png"
   },
   "solution/school_27475.png": {
     "role": "solution",
@@ -1355,7 +1483,8 @@
       "学習",
       "勉強",
       "スクール"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/school_27475.png"
   },
   "solution/school_27544.png": {
     "role": "solution",
@@ -1366,7 +1495,8 @@
       "学習",
       "勉強",
       "スクール"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/school_27544.png"
   },
   "solution/setsumei_25534.png": {
     "role": "solution",
@@ -1377,7 +1507,8 @@
       "説明",
       "プレゼン",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/setsumei_25534.png"
   },
   "solution/setsumei_25542.png": {
     "role": "solution",
@@ -1388,7 +1519,8 @@
       "説明",
       "プレゼン",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/setsumei_25542.png"
   },
   "solution/setsumei_26229.png": {
     "role": "solution",
@@ -1399,7 +1531,8 @@
       "説明",
       "プレゼン",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/setsumei_26229.png"
   },
   "solution/setsumei_27014.png": {
     "role": "solution",
@@ -1410,7 +1543,8 @@
       "説明",
       "プレゼン",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/setsumei_27014.png"
   },
   "solution/setsumei_27567.png": {
     "role": "solution",
@@ -1421,7 +1555,8 @@
       "説明",
       "プレゼン",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/setsumei_27567.png"
   },
   "solution/setsumei_27579.png": {
     "role": "solution",
@@ -1432,7 +1567,8 @@
       "説明",
       "プレゼン",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/setsumei_27579.png"
   },
   "explanation/step_13427.png": {
     "role": "explanation",
@@ -1443,7 +1579,8 @@
       "ステップ",
       "手順",
       "フロー"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/step_13427.png"
   },
   "explanation/step_13439.png": {
     "role": "explanation",
@@ -1454,7 +1591,8 @@
       "ステップ",
       "手順",
       "フロー"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/step_13439.png"
   },
   "explanation/step_13444.png": {
     "role": "explanation",
@@ -1465,7 +1603,8 @@
       "ステップ",
       "手順",
       "フロー"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/step_13444.png"
   },
   "explanation/step_13454.png": {
     "role": "explanation",
@@ -1476,7 +1615,8 @@
       "ステップ",
       "手順",
       "フロー"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/step_13454.png"
   },
   "explanation/step_13460.png": {
     "role": "explanation",
@@ -1487,7 +1627,8 @@
       "ステップ",
       "手順",
       "フロー"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/step_13460.png"
   },
   "explanation/step_13467.png": {
     "role": "explanation",
@@ -1498,7 +1639,8 @@
       "ステップ",
       "手順",
       "フロー"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/step_13467.png"
   },
   "pain/think_13720.png": {
     "role": "pain",
@@ -1509,7 +1651,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_13720.png"
   },
   "pain/think_13797.png": {
     "role": "pain",
@@ -1520,7 +1663,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_13797.png"
   },
   "pain/think_13808.png": {
     "role": "pain",
@@ -1531,7 +1675,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_13808.png"
   },
   "pain/think_19003.png": {
     "role": "pain",
@@ -1542,7 +1687,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_19003.png"
   },
   "pain/think_19052.png": {
     "role": "pain",
@@ -1553,7 +1699,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_19052.png"
   },
   "pain/think_19115.png": {
     "role": "pain",
@@ -1564,7 +1711,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_19115.png"
   },
   "pain/think_19203.png": {
     "role": "pain",
@@ -1575,7 +1723,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_19203.png"
   },
   "pain/think_19261.png": {
     "role": "pain",
@@ -1586,7 +1735,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_19261.png"
   },
   "pain/think_27122.png": {
     "role": "pain",
@@ -1597,7 +1747,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_27122.png"
   },
   "pain/think_27142.png": {
     "role": "pain",
@@ -1608,7 +1759,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_27142.png"
   },
   "pain/think_27262.png": {
     "role": "pain",
@@ -1619,7 +1771,8 @@
       "考える",
       "思案",
       "悩む"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/think_27262.png"
   },
   "pain/worry_13172.png": {
     "role": "pain",
@@ -1631,7 +1784,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_13172.png"
   },
   "pain/worry_13194.png": {
     "role": "pain",
@@ -1643,7 +1797,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_13194.png"
   },
   "pain/worry_13217.png": {
     "role": "pain",
@@ -1655,7 +1810,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_13217.png"
   },
   "pain/worry_16255.png": {
     "role": "pain",
@@ -1667,7 +1823,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_16255.png"
   },
   "pain/worry_16277.png": {
     "role": "pain",
@@ -1679,7 +1836,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_16277.png"
   },
   "pain/worry_17029.png": {
     "role": "pain",
@@ -1691,7 +1849,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_17029.png"
   },
   "pain/worry_17038.png": {
     "role": "pain",
@@ -1703,7 +1862,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_17038.png"
   },
   "pain/worry_18470.png": {
     "role": "pain",
@@ -1715,7 +1875,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_18470.png"
   },
   "pain/worry_18491.png": {
     "role": "pain",
@@ -1727,7 +1888,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_18491.png"
   },
   "pain/worry_18563.png": {
     "role": "pain",
@@ -1739,7 +1901,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_18563.png"
   },
   "pain/worry_18614.png": {
     "role": "pain",
@@ -1751,7 +1914,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_18614.png"
   },
   "pain/worry_18681.png": {
     "role": "pain",
@@ -1763,7 +1927,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_18681.png"
   },
   "pain/worry_18736.png": {
     "role": "pain",
@@ -1775,7 +1940,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_18736.png"
   },
   "pain/worry_18834.png": {
     "role": "pain",
@@ -1787,7 +1953,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_18834.png"
   },
   "pain/worry_18890.png": {
     "role": "pain",
@@ -1799,7 +1966,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_18890.png"
   },
   "pain/worry_18947.png": {
     "role": "pain",
@@ -1811,7 +1979,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_18947.png"
   },
   "pain/worry_20953.png": {
     "role": "pain",
@@ -1823,7 +1992,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_20953.png"
   },
   "pain/worry_20976.png": {
     "role": "pain",
@@ -1835,7 +2005,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_20976.png"
   },
   "pain/worry_25568.png": {
     "role": "pain",
@@ -1847,7 +2018,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_25568.png"
   },
   "pain/worry_25578.png": {
     "role": "pain",
@@ -1859,7 +2031,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_25578.png"
   },
   "pain/worry_27151.png": {
     "role": "pain",
@@ -1871,7 +2044,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_27151.png"
   },
   "pain/worry_27188.png": {
     "role": "pain",
@@ -1883,7 +2057,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_27188.png"
   },
   "pain/worry_27212.png": {
     "role": "pain",
@@ -1895,7 +2070,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_27212.png"
   },
   "pain/worry_27251.png": {
     "role": "pain",
@@ -1907,7 +2083,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_27251.png"
   },
   "pain/worry_27268.png": {
     "role": "pain",
@@ -1919,7 +2096,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_27268.png"
   },
   "pain/worry_27498.png": {
     "role": "pain",
@@ -1931,7 +2109,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_27498.png"
   },
   "pain/worry_27515.png": {
     "role": "pain",
@@ -1943,7 +2122,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_27515.png"
   },
   "pain/worry_27534.png": {
     "role": "pain",
@@ -1955,7 +2135,8 @@
       "ストレス",
       "困惑",
       "ビジネス"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/pain/worry_27534.png"
   },
   "solution/ai_1.png": {
     "role": "solution",
@@ -1966,7 +2147,8 @@
       "AI",
       "人工知能",
       "テクノロジー"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/ai_1.png"
   },
   "solution/ai_2.png": {
     "role": "solution",
@@ -1977,7 +2159,8 @@
       "AI",
       "人工知能",
       "テクノロジー"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/ai_2.png"
   },
   "solution/ai_3.png": {
     "role": "solution",
@@ -1988,7 +2171,8 @@
       "AI",
       "人工知能",
       "テクノロジー"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/ai_3.png"
   },
   "benefit/before_after_1.png": {
     "role": "benefit",
@@ -1999,7 +2183,8 @@
       "ビフォーアフター",
       "変化",
       "改善"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/before_after_1.png"
   },
   "benefit/before_after_2.png": {
     "role": "benefit",
@@ -2010,7 +2195,8 @@
       "ビフォーアフター",
       "変化",
       "改善"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/before_after_2.png"
   },
   "benefit/before_after_3.png": {
     "role": "benefit",
@@ -2021,7 +2207,8 @@
       "ビフォーアフター",
       "変化",
       "改善"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/before_after_3.png"
   },
   "hero/businessman_1.png": {
     "role": "hero",
@@ -2032,7 +2219,8 @@
       "ビジネスマン",
       "男性",
       "プロ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/businessman_1.png"
   },
   "hero/businessman_2.png": {
     "role": "hero",
@@ -2043,7 +2231,8 @@
       "ビジネスマン",
       "男性",
       "プロ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/businessman_2.png"
   },
   "hero/businessman_3.png": {
     "role": "hero",
@@ -2054,7 +2243,8 @@
       "ビジネスマン",
       "男性",
       "プロ"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/hero/businessman_3.png"
   },
   "explanation/checklist_1.png": {
     "role": "explanation",
@@ -2064,7 +2254,8 @@
     "tags": [
       "チェックリスト",
       "確認"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/checklist_1.png"
   },
   "explanation/checklist_2.png": {
     "role": "explanation",
@@ -2074,7 +2265,8 @@
     "tags": [
       "チェックリスト",
       "確認"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/checklist_2.png"
   },
   "explanation/explain_1.png": {
     "role": "explanation",
@@ -2085,7 +2277,8 @@
       "説明",
       "図解",
       "プレゼン"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/explain_1.png"
   },
   "explanation/explain_2.png": {
     "role": "explanation",
@@ -2096,7 +2289,8 @@
       "説明",
       "図解",
       "プレゼン"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/explain_2.png"
   },
   "explanation/explain_3.png": {
     "role": "explanation",
@@ -2107,7 +2301,8 @@
       "説明",
       "図解",
       "プレゼン"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/explain_3.png"
   },
   "social_proof/graph_1.png": {
     "role": "social_proof",
@@ -2118,7 +2313,8 @@
       "グラフ",
       "実績",
       "成長"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/graph_1.png"
   },
   "social_proof/graph_2.png": {
     "role": "social_proof",
@@ -2129,7 +2325,8 @@
       "グラフ",
       "実績",
       "成長"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/graph_2.png"
   },
   "social_proof/graph_3.png": {
     "role": "social_proof",
@@ -2140,7 +2337,8 @@
       "グラフ",
       "実績",
       "成長"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/graph_3.png"
   },
   "solution/pc_work_1.png": {
     "role": "solution",
@@ -2151,7 +2349,8 @@
       "PC作業",
       "仕事",
       "パソコン"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/pc_work_1.png"
   },
   "solution/pc_work_2.png": {
     "role": "solution",
@@ -2162,7 +2361,8 @@
       "PC作業",
       "仕事",
       "パソコン"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/pc_work_2.png"
   },
   "solution/pc_work_3.png": {
     "role": "solution",
@@ -2173,7 +2373,8 @@
       "PC作業",
       "仕事",
       "パソコン"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/pc_work_3.png"
   },
   "explanation/point_1.png": {
     "role": "explanation",
@@ -2184,7 +2385,8 @@
       "ポイント",
       "重要点",
       "指摘"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/point_1.png"
   },
   "explanation/point_2.png": {
     "role": "explanation",
@@ -2195,7 +2397,8 @@
       "ポイント",
       "重要点",
       "指摘"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/point_2.png"
   },
   "explanation/point_3.png": {
     "role": "explanation",
@@ -2206,7 +2409,8 @@
       "ポイント",
       "重要点",
       "指摘"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/explanation/point_3.png"
   },
   "solution/presentation_1.png": {
     "role": "solution",
@@ -2217,7 +2421,8 @@
       "プレゼン",
       "説明",
       "発表"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/presentation_1.png"
   },
   "solution/presentation_2.png": {
     "role": "solution",
@@ -2228,7 +2433,8 @@
       "プレゼン",
       "説明",
       "発表"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/presentation_2.png"
   },
   "solution/presentation_3.png": {
     "role": "solution",
@@ -2239,7 +2445,8 @@
       "プレゼン",
       "説明",
       "発表"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/presentation_3.png"
   },
   "social_proof/ranking_1.png": {
     "role": "social_proof",
@@ -2250,7 +2457,8 @@
       "ランキング",
       "順位",
       "評価"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/ranking_1.png"
   },
   "social_proof/ranking_2.png": {
     "role": "social_proof",
@@ -2261,7 +2469,8 @@
       "ランキング",
       "順位",
       "評価"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/ranking_2.png"
   },
   "social_proof/ranking_3.png": {
     "role": "social_proof",
@@ -2272,7 +2481,8 @@
       "ランキング",
       "順位",
       "評価"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/social_proof/ranking_3.png"
   },
   "solution/smartphone_1.png": {
     "role": "solution",
@@ -2282,7 +2492,8 @@
     "tags": [
       "スマホ",
       "モバイル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/smartphone_1.png"
   },
   "solution/smartphone_2.png": {
     "role": "solution",
@@ -2292,7 +2503,8 @@
     "tags": [
       "スマホ",
       "モバイル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/smartphone_2.png"
   },
   "solution/smartphone_3.png": {
     "role": "solution",
@@ -2302,7 +2514,8 @@
     "tags": [
       "スマホ",
       "モバイル"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/smartphone_3.png"
   },
   "benefit/success_1.png": {
     "role": "benefit",
@@ -2313,7 +2526,8 @@
       "成功",
       "達成",
       "笑顔"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/success_1.png"
   },
   "benefit/success_2.png": {
     "role": "benefit",
@@ -2324,7 +2538,8 @@
       "成功",
       "達成",
       "笑顔"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/success_2.png"
   },
   "benefit/success_3.png": {
     "role": "benefit",
@@ -2335,7 +2550,8 @@
       "成功",
       "達成",
       "笑顔"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/benefit/success_3.png"
   },
   "solution/writing_1.png": {
     "role": "solution",
@@ -2346,6 +2562,7 @@
       "ライティング",
       "文章",
       "記事"
-    ]
+    ],
+    "url": "https://raw.githubusercontent.com/shimotomaibs/lp-assets/main/solution/writing_1.png"
   }
 }
