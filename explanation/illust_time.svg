@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#0d0d1f"/>
+  <!-- Clock outer -->
+  <circle cx="200" cy="145" r="80" fill="#1a1a2e" stroke="#333" stroke-width="2"/>
+  <circle cx="200" cy="145" r="72" fill="none" stroke="#1e1e3a" stroke-width="1"/>
+  <!-- Clock ticks -->
+  <line x1="200" y1="77" x2="200" y2="87" stroke="#555" stroke-width="2" stroke-linecap="round"/>
+  <line x1="200" y1="203" x2="200" y2="213" stroke="#555" stroke-width="2" stroke-linecap="round"/>
+  <line x1="128" y1="145" x2="138" y2="145" stroke="#555" stroke-width="2" stroke-linecap="round"/>
+  <line x1="262" y1="145" x2="272" y2="145" stroke="#555" stroke-width="2" stroke-linecap="round"/>
+  <!-- Clock hands - pointing to fast time (short hour hand) -->
+  <line x1="200" y1="145" x2="200" y2="105" stroke="#00d4b4" stroke-width="3" stroke-linecap="round"/>
+  <line x1="200" y1="145" x2="230" y2="145" stroke="#f0f0f0" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="200" cy="145" r="5" fill="#00d4b4"/>
+  <!-- Lightning bolt (speed) -->
+  <path d="M220 90 L208 115 L218 115 L205 142 L230 108 L218 108 Z" fill="#ffa500" opacity="0.9"/>
+  <!-- Before/After labels -->
+  <rect x="44" y="115" width="68" height="44" rx="8" fill="#3a1010" stroke="#e05555" stroke-width="1"/>
+  <text x="78" y="133" font-family="sans-serif" font-size="10" fill="#e05555" text-anchor="middle">BEFORE</text>
+  <text x="78" y="150" font-family="sans-serif" font-size="13" fill="#f0f0f0" font-weight="bold" text-anchor="middle">10時間</text>
+  <rect x="288" y="115" width="68" height="44" rx="8" fill="#0a1a0d" stroke="#3dba5e" stroke-width="1"/>
+  <text x="322" y="133" font-family="sans-serif" font-size="10" fill="#3dba5e" text-anchor="middle">AFTER</text>
+  <text x="322" y="150" font-family="sans-serif" font-size="13" fill="#f0f0f0" font-weight="bold" text-anchor="middle">数十分</text>
+  <text x="200" y="262" font-family="sans-serif" font-size="13" fill="#aaa" text-anchor="middle">記事生成時間が劇的に短縮</text>
+</svg>

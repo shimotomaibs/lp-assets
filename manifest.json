@@ -1,0 +1,2351 @@
+{
+  "hero/hero_happy_p.jpg": {
+    "role": "hero",
+    "type": "photo",
+    "source": "pexels",
+    "description": "笑顔でPCを操作する女性ブロガー",
+    "tags": [
+      "笑顔",
+      "女性",
+      "ブロガー",
+      "PC"
+    ]
+  },
+  "hero/hero_creator_p.jpg": {
+    "role": "hero",
+    "type": "photo",
+    "source": "pexels",
+    "description": "コンテンツ制作に取り組む女性",
+    "tags": [
+      "女性",
+      "クリエイター",
+      "コンテンツ"
+    ]
+  },
+  "hero/hero_working.jpg": {
+    "role": "hero",
+    "type": "photo",
+    "source": "pexels",
+    "description": "ノートPCで作業する人物（前向き）",
+    "tags": [
+      "女性",
+      "作業中",
+      "PC",
+      "前向き"
+    ]
+  },
+  "hero/hero_working_2.jpg": {
+    "role": "hero",
+    "type": "photo",
+    "source": "pexels",
+    "description": "PC作業中の人物（前向き）",
+    "tags": [
+      "作業中",
+      "PC",
+      "前向き"
+    ]
+  },
+  "hero/hero_cafe.jpg": {
+    "role": "hero",
+    "type": "photo",
+    "source": "pexels",
+    "description": "カフェでPC作業",
+    "tags": [
+      "カフェ",
+      "作業",
+      "リラックス"
+    ]
+  },
+  "hero/hero_creative.jpg": {
+    "role": "hero",
+    "type": "photo",
+    "source": "pexels",
+    "description": "クリエイティブな作業シーン",
+    "tags": [
+      "クリエイティブ",
+      "作業",
+      "アイデア"
+    ]
+  },
+  "hero/hero_home_office.jpg": {
+    "role": "hero",
+    "type": "photo",
+    "source": "pexels",
+    "description": "自宅オフィスでの作業",
+    "tags": [
+      "在宅",
+      "ホームオフィス",
+      "PC"
+    ]
+  },
+  "hero/hero_morning.jpg": {
+    "role": "hero",
+    "type": "photo",
+    "source": "pexels",
+    "description": "清潔感のある朝の作業シーン",
+    "tags": [
+      "朝",
+      "スッキリ",
+      "清潔感"
+    ]
+  },
+  "hero/hero_natural.jpg": {
+    "role": "hero",
+    "type": "photo",
+    "source": "pexels",
+    "description": "ナチュラルなPC作業",
+    "tags": [
+      "ナチュラル",
+      "女性",
+      "PC"
+    ]
+  },
+  "pain/pain_frustrated_p.jpg": {
+    "role": "pain",
+    "type": "photo",
+    "source": "pexels",
+    "description": "PCの前で疲弊するビジネスマン",
+    "tags": [
+      "疲弊",
+      "男性",
+      "PC前",
+      "ストレス"
+    ]
+  },
+  "pain/pain_overwork_p.jpg": {
+    "role": "pain",
+    "type": "photo",
+    "source": "pexels",
+    "description": "過労・残業でストレスを抱えた人物",
+    "tags": [
+      "残業",
+      "疲労",
+      "PC",
+      "ストレス"
+    ]
+  },
+  "pain/pain_frustrated.jpg": {
+    "role": "pain",
+    "type": "photo",
+    "source": "pexels",
+    "description": "PCの前で困惑する人物",
+    "tags": [
+      "困惑",
+      "疲れ",
+      "PC"
+    ]
+  },
+  "pain/pain_frustrated_2.jpg": {
+    "role": "pain",
+    "type": "photo",
+    "source": "pexels",
+    "description": "PCの前で困惑する人物2",
+    "tags": [
+      "困惑",
+      "疲れ",
+      "PC"
+    ]
+  },
+  "pain/pain_frustrated_man.jpg": {
+    "role": "pain",
+    "type": "photo",
+    "source": "pexels",
+    "description": "困惑する男性",
+    "tags": [
+      "困惑",
+      "男性",
+      "PC"
+    ]
+  },
+  "pain/pain_burnout.jpg": {
+    "role": "pain",
+    "type": "photo",
+    "source": "pexels",
+    "description": "燃え尽き症候群・疲弊",
+    "tags": [
+      "燃え尽き",
+      "疲弊",
+      "ストレス"
+    ]
+  },
+  "pain/pain_overwhelmed.jpg": {
+    "role": "pain",
+    "type": "photo",
+    "source": "pexels",
+    "description": "業務量に圧倒される人物",
+    "tags": [
+      "圧倒",
+      "ストレス",
+      "多忙"
+    ]
+  },
+  "pain/pain_tired_night.jpg": {
+    "role": "pain",
+    "type": "photo",
+    "source": "pexels",
+    "description": "深夜の残業・疲労",
+    "tags": [
+      "夜間作業",
+      "疲労",
+      "残業"
+    ]
+  },
+  "pain/pain_woman_stress.jpg": {
+    "role": "pain",
+    "type": "photo",
+    "source": "pexels",
+    "description": "ストレスを感じる女性",
+    "tags": [
+      "ストレス",
+      "女性",
+      "悩み"
+    ]
+  },
+  "benefit/after_success_p.jpg": {
+    "role": "benefit",
+    "type": "photo",
+    "source": "pexels",
+    "description": "成功・達成感を表す人物",
+    "tags": [
+      "成功",
+      "笑顔",
+      "達成"
+    ]
+  },
+  "benefit/after_success.jpg": {
+    "role": "benefit",
+    "type": "photo",
+    "source": "pexels",
+    "description": "成功した表情の人物",
+    "tags": [
+      "成功",
+      "笑顔",
+      "達成"
+    ]
+  },
+  "benefit/after_happy_woman.jpg": {
+    "role": "benefit",
+    "type": "photo",
+    "source": "pexels",
+    "description": "幸せそうな女性",
+    "tags": [
+      "幸せ",
+      "女性",
+      "笑顔"
+    ]
+  },
+  "benefit/after_relaxed_man.jpg": {
+    "role": "benefit",
+    "type": "photo",
+    "source": "pexels",
+    "description": "リラックスした男性",
+    "tags": [
+      "リラックス",
+      "男性"
+    ]
+  },
+  "benefit/after_smile.jpg": {
+    "role": "benefit",
+    "type": "photo",
+    "source": "pexels",
+    "description": "満足・笑顔の人物",
+    "tags": [
+      "笑顔",
+      "満足"
+    ]
+  },
+  "benefit/after_celebrate.jpg": {
+    "role": "benefit",
+    "type": "photo",
+    "source": "pexels",
+    "description": "達成を祝う",
+    "tags": [
+      "祝う",
+      "達成",
+      "笑顔"
+    ]
+  },
+  "benefit/life_freelancer.jpg": {
+    "role": "benefit",
+    "type": "photo",
+    "source": "pexels",
+    "description": "フリーランス・自由な働き方",
+    "tags": [
+      "フリーランス",
+      "自由"
+    ]
+  },
+  "benefit/life_sidehustle.jpg": {
+    "role": "benefit",
+    "type": "photo",
+    "source": "pexels",
+    "description": "副業・在宅ワーク",
+    "tags": [
+      "副業",
+      "在宅"
+    ]
+  },
+  "benefit/life_desk_setup.jpg": {
+    "role": "benefit",
+    "type": "photo",
+    "source": "pexels",
+    "description": "すっきりしたデスク環境",
+    "tags": [
+      "デスク",
+      "整理整頓"
+    ]
+  },
+  "solution/illust_ai.svg": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "AI・人工知能のイラスト",
+    "tags": [
+      "AI",
+      "人工知能"
+    ]
+  },
+  "solution/illust_ai_px.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "AI・ロボットのPixabayイラスト",
+    "tags": [
+      "AI",
+      "人工知能",
+      "ロボット"
+    ]
+  },
+  "solution/illust_ai_brain.jpg": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "AI・ブレインイメージ",
+    "tags": [
+      "AI",
+      "脳",
+      "思考"
+    ]
+  },
+  "solution/illust_chatbot.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "チャットボットのイラスト",
+    "tags": [
+      "チャットボット",
+      "AI"
+    ]
+  },
+  "solution/illust_ml.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "機械学習のイラスト",
+    "tags": [
+      "機械学習",
+      "AI"
+    ]
+  },
+  "solution/illust_robot.jpg": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "ロボットのイラスト",
+    "tags": [
+      "ロボット",
+      "AI"
+    ]
+  },
+  "solution/illust_writing.svg": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "ライティングのイラスト",
+    "tags": [
+      "ライティング",
+      "記事"
+    ]
+  },
+  "solution/illust_writing_px.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "ライティング・文章作成",
+    "tags": [
+      "ライティング",
+      "文章"
+    ]
+  },
+  "solution/illust_blog.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "ブログ・記事作成のイラスト",
+    "tags": [
+      "ブログ",
+      "記事作成"
+    ]
+  },
+  "solution/illust_copywriting.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "コピーライティングのイラスト",
+    "tags": [
+      "コピーライティング"
+    ]
+  },
+  "solution/illust_content.jpg": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "コンテンツ作成のイラスト",
+    "tags": [
+      "コンテンツ",
+      "作成"
+    ]
+  },
+  "solution/illust_document.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "文書・ドキュメント",
+    "tags": [
+      "文書",
+      "ドキュメント"
+    ]
+  },
+  "solution/illust_keyword.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "キーワード・SEO",
+    "tags": [
+      "キーワード",
+      "SEO"
+    ]
+  },
+  "solution/illust_seo2.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "SEO・検索最適化",
+    "tags": [
+      "SEO",
+      "検索"
+    ]
+  },
+  "solution/illust_seo_px.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "SEO・検索上位表示",
+    "tags": [
+      "SEO",
+      "検索",
+      "上位"
+    ]
+  },
+  "solution/illust_online_biz.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "オンラインビジネス",
+    "tags": [
+      "オンライン",
+      "ビジネス"
+    ]
+  },
+  "benefit/illust_income.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "収入・稼ぐイラスト",
+    "tags": [
+      "収入",
+      "稼ぐ",
+      "成果"
+    ]
+  },
+  "benefit/illust_goal.jpg": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "目標達成・ゴールのイラスト",
+    "tags": [
+      "目標達成",
+      "ゴール"
+    ]
+  },
+  "benefit/illust_rocket.jpg": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "ロケット・急成長",
+    "tags": [
+      "成長",
+      "スピード",
+      "上昇"
+    ]
+  },
+  "benefit/illust_productivity.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "生産性・効率アップ",
+    "tags": [
+      "生産性",
+      "効率"
+    ]
+  },
+  "explanation/illust_checklist.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "チェックリストのイラスト",
+    "tags": [
+      "チェックリスト",
+      "確認"
+    ]
+  },
+  "explanation/illust_time.svg": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "時間・効率化のイラスト",
+    "tags": [
+      "時間",
+      "効率化"
+    ]
+  },
+  "explanation/illust_time_px.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "時間・スピード（Pixabay）",
+    "tags": [
+      "時間",
+      "速度"
+    ]
+  },
+  "explanation/illust_affiliate.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "アフィリエイト図解",
+    "tags": [
+      "アフィリエイト",
+      "図解"
+    ]
+  },
+  "explanation/illust_analytics.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "pixabay",
+    "description": "分析・データのイラスト",
+    "tags": [
+      "分析",
+      "データ"
+    ]
+  },
+  "explanation/arrow_16925.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト arrow カテゴリ",
+    "tags": [
+      "矢印",
+      "方向",
+      "上昇"
+    ]
+  },
+  "explanation/arrow_16931.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト arrow カテゴリ",
+    "tags": [
+      "矢印",
+      "方向",
+      "上昇"
+    ]
+  },
+  "explanation/arrow_16939.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト arrow カテゴリ",
+    "tags": [
+      "矢印",
+      "方向",
+      "上昇"
+    ]
+  },
+  "explanation/arrow_16953.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト arrow カテゴリ",
+    "tags": [
+      "矢印",
+      "方向",
+      "上昇"
+    ]
+  },
+  "explanation/arrow_17849.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト arrow カテゴリ",
+    "tags": [
+      "矢印",
+      "方向",
+      "上昇"
+    ]
+  },
+  "explanation/arrow_17890.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト arrow カテゴリ",
+    "tags": [
+      "矢印",
+      "方向",
+      "上昇"
+    ]
+  },
+  "solution/biz_27614.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "solution/biz_27624.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "solution/biz_27646.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "solution/biz_27653.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "solution/biz_27663.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "solution/biz_27670.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "solution/biz_pc_1_26756.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "solution/biz_pc_2_26745.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "solution/biz_pc_3_26735.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "solution/biz_pc_4_26725.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト biz カテゴリ",
+    "tags": [
+      "ビジネス",
+      "プロフェッショナル"
+    ]
+  },
+  "explanation/check_15358.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト check カテゴリ",
+    "tags": [
+      "チェック",
+      "確認",
+      "リスト"
+    ]
+  },
+  "explanation/check_16860.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト check カテゴリ",
+    "tags": [
+      "チェック",
+      "確認",
+      "リスト"
+    ]
+  },
+  "explanation/check_16868.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト check カテゴリ",
+    "tags": [
+      "チェック",
+      "確認",
+      "リスト"
+    ]
+  },
+  "explanation/check_23427.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト check カテゴリ",
+    "tags": [
+      "チェック",
+      "確認",
+      "リスト"
+    ]
+  },
+  "explanation/check_23434.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト check カテゴリ",
+    "tags": [
+      "チェック",
+      "確認",
+      "リスト"
+    ]
+  },
+  "explanation/check_23502.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト check カテゴリ",
+    "tags": [
+      "チェック",
+      "確認",
+      "リスト"
+    ]
+  },
+  "explanation/flow_15820.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト flow カテゴリ",
+    "tags": [
+      "フロー",
+      "プロセス"
+    ]
+  },
+  "explanation/flow_15841.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト flow カテゴリ",
+    "tags": [
+      "フロー",
+      "プロセス"
+    ]
+  },
+  "social_proof/graph_16939.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト graph カテゴリ",
+    "tags": [
+      "グラフ",
+      "実績",
+      "データ"
+    ]
+  },
+  "social_proof/graph_16953.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト graph カテゴリ",
+    "tags": [
+      "グラフ",
+      "実績",
+      "データ"
+    ]
+  },
+  "social_proof/graph_17814.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト graph カテゴリ",
+    "tags": [
+      "グラフ",
+      "実績",
+      "データ"
+    ]
+  },
+  "social_proof/graph_17915.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト graph カテゴリ",
+    "tags": [
+      "グラフ",
+      "実績",
+      "データ"
+    ]
+  },
+  "social_proof/graph_20381.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト graph カテゴリ",
+    "tags": [
+      "グラフ",
+      "実績",
+      "データ"
+    ]
+  },
+  "social_proof/graph_20399.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト graph カテゴリ",
+    "tags": [
+      "グラフ",
+      "実績",
+      "データ"
+    ]
+  },
+  "explanation/hikaku_24996.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト hikaku カテゴリ",
+    "tags": [
+      "比較",
+      "対比"
+    ]
+  },
+  "explanation/hikaku_25011.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト hikaku カテゴリ",
+    "tags": [
+      "比較",
+      "対比"
+    ]
+  },
+  "explanation/hikaku_25017.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト hikaku カテゴリ",
+    "tags": [
+      "比較",
+      "対比"
+    ]
+  },
+  "explanation/hikaku_25024.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト hikaku カテゴリ",
+    "tags": [
+      "比較",
+      "対比"
+    ]
+  },
+  "explanation/hikaku_25030.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト hikaku カテゴリ",
+    "tags": [
+      "比較",
+      "対比"
+    ]
+  },
+  "explanation/icon_27040.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト icon カテゴリ",
+    "tags": [
+      "アイコン",
+      "記号"
+    ]
+  },
+  "explanation/icon_27047.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト icon カテゴリ",
+    "tags": [
+      "アイコン",
+      "記号"
+    ]
+  },
+  "explanation/icon_27288.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト icon カテゴリ",
+    "tags": [
+      "アイコン",
+      "記号"
+    ]
+  },
+  "explanation/icon_27315.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト icon カテゴリ",
+    "tags": [
+      "アイコン",
+      "記号"
+    ]
+  },
+  "explanation/icon_27686.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト icon カテゴリ",
+    "tags": [
+      "アイコン",
+      "記号"
+    ]
+  },
+  "explanation/icon_27812.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト icon カテゴリ",
+    "tags": [
+      "アイコン",
+      "記号"
+    ]
+  },
+  "social_proof/money_16220.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト money カテゴリ",
+    "tags": [
+      "収益",
+      "お金",
+      "成果"
+    ]
+  },
+  "social_proof/money_16287.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト money カテゴリ",
+    "tags": [
+      "収益",
+      "お金",
+      "成果"
+    ]
+  },
+  "social_proof/money_18139.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト money カテゴリ",
+    "tags": [
+      "収益",
+      "お金",
+      "成果"
+    ]
+  },
+  "social_proof/money_22608.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト money カテゴリ",
+    "tags": [
+      "収益",
+      "お金",
+      "成果"
+    ]
+  },
+  "social_proof/money_23398.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト money カテゴリ",
+    "tags": [
+      "収益",
+      "お金",
+      "成果"
+    ]
+  },
+  "social_proof/money_26959.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト money カテゴリ",
+    "tags": [
+      "収益",
+      "お金",
+      "成果"
+    ]
+  },
+  "solution/person_27663.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "お辞儀する女性ビジネスパーソン",
+    "tags": [
+      "お辞儀",
+      "女性",
+      "プロ"
+    ]
+  },
+  "solution/person_27670.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "お辞儀する男性ビジネスパーソン",
+    "tags": [
+      "お辞儀",
+      "男性",
+      "プロ"
+    ]
+  },
+  "solution/person_27676.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "お辞儀する作業員",
+    "tags": [
+      "お辞儀",
+      "作業員"
+    ]
+  },
+  "pain/person_27825.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "考え込む男性",
+    "tags": [
+      "考える",
+      "男性",
+      "無表情"
+    ]
+  },
+  "hero/person_27840.png": {
+    "role": "hero",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "笑顔の男性（ポジティブ）",
+    "tags": [
+      "笑顔",
+      "男性",
+      "明るい"
+    ]
+  },
+  "pain/person_27846.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "悩む男性",
+    "tags": [
+      "悩み",
+      "男性",
+      "ストレス"
+    ]
+  },
+  "explanation/point_13510.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト point カテゴリ",
+    "tags": [
+      "ポイント",
+      "重要"
+    ]
+  },
+  "explanation/point_13531.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト point カテゴリ",
+    "tags": [
+      "ポイント",
+      "重要"
+    ]
+  },
+  "explanation/point_13553.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト point カテゴリ",
+    "tags": [
+      "ポイント",
+      "重要"
+    ]
+  },
+  "explanation/point_13573.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト point カテゴリ",
+    "tags": [
+      "ポイント",
+      "重要"
+    ]
+  },
+  "explanation/point_14632.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト point カテゴリ",
+    "tags": [
+      "ポイント",
+      "重要"
+    ]
+  },
+  "explanation/point_22608.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト point カテゴリ",
+    "tags": [
+      "ポイント",
+      "重要"
+    ]
+  },
+  "hero/popular_10199.png": {
+    "role": "hero",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "いろいろな表情の女性",
+    "tags": [
+      "女性",
+      "表情",
+      "豊か"
+    ]
+  },
+  "benefit/popular_11324.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "応援するビジネスパーソン",
+    "tags": [
+      "応援",
+      "ビジネス",
+      "達成"
+    ]
+  },
+  "benefit/popular_13710.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "家族（笑顔）",
+    "tags": [
+      "家族",
+      "笑顔",
+      "幸福"
+    ]
+  },
+  "solution/popular_17500.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "人気イラスト（ビジネス）",
+    "tags": [
+      "ビジネス"
+    ]
+  },
+  "solution/popular_18225.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "人気イラスト（ビジネス2）",
+    "tags": [
+      "ビジネス"
+    ]
+  },
+  "solution/popular_20036.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "人気イラスト（ビジネス3）",
+    "tags": [
+      "ビジネス"
+    ]
+  },
+  "solution/popular_27539.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "虫眼鏡を持つビジネスパーソン",
+    "tags": [
+      "ビジネス",
+      "虫眼鏡"
+    ]
+  },
+  "social_proof/popular_9780.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "グラフと人（実績）",
+    "tags": [
+      "グラフ",
+      "人物",
+      "成長"
+    ]
+  },
+  "benefit/pose_26521.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ガッツポーズ・達成感",
+    "tags": [
+      "ガッツポーズ",
+      "達成"
+    ]
+  },
+  "benefit/pose_26527.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ガッツポーズ・達成感2",
+    "tags": [
+      "ガッツポーズ",
+      "達成"
+    ]
+  },
+  "benefit/pose_27579.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "元気・前向きな女性ポーズ",
+    "tags": [
+      "元気",
+      "前向き",
+      "女性"
+    ]
+  },
+  "solution/school_26786.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト school カテゴリ",
+    "tags": [
+      "学習",
+      "勉強",
+      "スクール"
+    ]
+  },
+  "solution/school_26806.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト school カテゴリ",
+    "tags": [
+      "学習",
+      "勉強",
+      "スクール"
+    ]
+  },
+  "solution/school_26813.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト school カテゴリ",
+    "tags": [
+      "学習",
+      "勉強",
+      "スクール"
+    ]
+  },
+  "solution/school_27332.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト school カテゴリ",
+    "tags": [
+      "学習",
+      "勉強",
+      "スクール"
+    ]
+  },
+  "solution/school_27340.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト school カテゴリ",
+    "tags": [
+      "学習",
+      "勉強",
+      "スクール"
+    ]
+  },
+  "solution/school_27346.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト school カテゴリ",
+    "tags": [
+      "学習",
+      "勉強",
+      "スクール"
+    ]
+  },
+  "solution/school_27475.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト school カテゴリ",
+    "tags": [
+      "学習",
+      "勉強",
+      "スクール"
+    ]
+  },
+  "solution/school_27544.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト school カテゴリ",
+    "tags": [
+      "学習",
+      "勉強",
+      "スクール"
+    ]
+  },
+  "solution/setsumei_25534.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト setsumei カテゴリ",
+    "tags": [
+      "説明",
+      "プレゼン",
+      "ビジネス"
+    ]
+  },
+  "solution/setsumei_25542.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト setsumei カテゴリ",
+    "tags": [
+      "説明",
+      "プレゼン",
+      "ビジネス"
+    ]
+  },
+  "solution/setsumei_26229.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト setsumei カテゴリ",
+    "tags": [
+      "説明",
+      "プレゼン",
+      "ビジネス"
+    ]
+  },
+  "solution/setsumei_27014.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト setsumei カテゴリ",
+    "tags": [
+      "説明",
+      "プレゼン",
+      "ビジネス"
+    ]
+  },
+  "solution/setsumei_27567.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト setsumei カテゴリ",
+    "tags": [
+      "説明",
+      "プレゼン",
+      "ビジネス"
+    ]
+  },
+  "solution/setsumei_27579.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト setsumei カテゴリ",
+    "tags": [
+      "説明",
+      "プレゼン",
+      "ビジネス"
+    ]
+  },
+  "explanation/step_13427.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト step カテゴリ",
+    "tags": [
+      "ステップ",
+      "手順",
+      "フロー"
+    ]
+  },
+  "explanation/step_13439.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト step カテゴリ",
+    "tags": [
+      "ステップ",
+      "手順",
+      "フロー"
+    ]
+  },
+  "explanation/step_13444.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト step カテゴリ",
+    "tags": [
+      "ステップ",
+      "手順",
+      "フロー"
+    ]
+  },
+  "explanation/step_13454.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト step カテゴリ",
+    "tags": [
+      "ステップ",
+      "手順",
+      "フロー"
+    ]
+  },
+  "explanation/step_13460.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト step カテゴリ",
+    "tags": [
+      "ステップ",
+      "手順",
+      "フロー"
+    ]
+  },
+  "explanation/step_13467.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト step カテゴリ",
+    "tags": [
+      "ステップ",
+      "手順",
+      "フロー"
+    ]
+  },
+  "pain/think_13720.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_13797.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_13808.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_19003.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_19052.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_19115.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_19203.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_19261.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_27122.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_27142.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/think_27262.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト think カテゴリ",
+    "tags": [
+      "考える",
+      "思案",
+      "悩む"
+    ]
+  },
+  "pain/worry_13172.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_13194.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_13217.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_16255.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_16277.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_17029.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_17038.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_18470.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_18491.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_18563.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_18614.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_18681.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_18736.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_18834.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_18890.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_18947.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_20953.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_20976.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_25568.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_25578.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_27151.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_27188.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_27212.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_27251.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_27268.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_27498.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_27515.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "pain/worry_27534.png": {
+    "role": "pain",
+    "type": "illustration",
+    "source": "soco-st",
+    "description": "ソコスト worry カテゴリ",
+    "tags": [
+      "悩む",
+      "ストレス",
+      "困惑",
+      "ビジネス"
+    ]
+  },
+  "solution/ai_1.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや ai",
+    "tags": [
+      "AI",
+      "人工知能",
+      "テクノロジー"
+    ]
+  },
+  "solution/ai_2.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや ai",
+    "tags": [
+      "AI",
+      "人工知能",
+      "テクノロジー"
+    ]
+  },
+  "solution/ai_3.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや ai",
+    "tags": [
+      "AI",
+      "人工知能",
+      "テクノロジー"
+    ]
+  },
+  "benefit/before_after_1.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや before_after",
+    "tags": [
+      "ビフォーアフター",
+      "変化",
+      "改善"
+    ]
+  },
+  "benefit/before_after_2.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや before_after",
+    "tags": [
+      "ビフォーアフター",
+      "変化",
+      "改善"
+    ]
+  },
+  "benefit/before_after_3.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや before_after",
+    "tags": [
+      "ビフォーアフター",
+      "変化",
+      "改善"
+    ]
+  },
+  "hero/businessman_1.png": {
+    "role": "hero",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや businessman",
+    "tags": [
+      "ビジネスマン",
+      "男性",
+      "プロ"
+    ]
+  },
+  "hero/businessman_2.png": {
+    "role": "hero",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや businessman",
+    "tags": [
+      "ビジネスマン",
+      "男性",
+      "プロ"
+    ]
+  },
+  "hero/businessman_3.png": {
+    "role": "hero",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや businessman",
+    "tags": [
+      "ビジネスマン",
+      "男性",
+      "プロ"
+    ]
+  },
+  "explanation/checklist_1.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや checklist",
+    "tags": [
+      "チェックリスト",
+      "確認"
+    ]
+  },
+  "explanation/checklist_2.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや checklist",
+    "tags": [
+      "チェックリスト",
+      "確認"
+    ]
+  },
+  "explanation/explain_1.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや explain",
+    "tags": [
+      "説明",
+      "図解",
+      "プレゼン"
+    ]
+  },
+  "explanation/explain_2.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや explain",
+    "tags": [
+      "説明",
+      "図解",
+      "プレゼン"
+    ]
+  },
+  "explanation/explain_3.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや explain",
+    "tags": [
+      "説明",
+      "図解",
+      "プレゼン"
+    ]
+  },
+  "social_proof/graph_1.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや graph",
+    "tags": [
+      "グラフ",
+      "実績",
+      "成長"
+    ]
+  },
+  "social_proof/graph_2.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや graph",
+    "tags": [
+      "グラフ",
+      "実績",
+      "成長"
+    ]
+  },
+  "social_proof/graph_3.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや graph",
+    "tags": [
+      "グラフ",
+      "実績",
+      "成長"
+    ]
+  },
+  "solution/pc_work_1.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや pc_work",
+    "tags": [
+      "PC作業",
+      "仕事",
+      "パソコン"
+    ]
+  },
+  "solution/pc_work_2.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや pc_work",
+    "tags": [
+      "PC作業",
+      "仕事",
+      "パソコン"
+    ]
+  },
+  "solution/pc_work_3.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや pc_work",
+    "tags": [
+      "PC作業",
+      "仕事",
+      "パソコン"
+    ]
+  },
+  "explanation/point_1.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや point",
+    "tags": [
+      "ポイント",
+      "重要点",
+      "指摘"
+    ]
+  },
+  "explanation/point_2.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや point",
+    "tags": [
+      "ポイント",
+      "重要点",
+      "指摘"
+    ]
+  },
+  "explanation/point_3.png": {
+    "role": "explanation",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや point",
+    "tags": [
+      "ポイント",
+      "重要点",
+      "指摘"
+    ]
+  },
+  "solution/presentation_1.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや presentation",
+    "tags": [
+      "プレゼン",
+      "説明",
+      "発表"
+    ]
+  },
+  "solution/presentation_2.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや presentation",
+    "tags": [
+      "プレゼン",
+      "説明",
+      "発表"
+    ]
+  },
+  "solution/presentation_3.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや presentation",
+    "tags": [
+      "プレゼン",
+      "説明",
+      "発表"
+    ]
+  },
+  "social_proof/ranking_1.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや ranking",
+    "tags": [
+      "ランキング",
+      "順位",
+      "評価"
+    ]
+  },
+  "social_proof/ranking_2.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや ranking",
+    "tags": [
+      "ランキング",
+      "順位",
+      "評価"
+    ]
+  },
+  "social_proof/ranking_3.png": {
+    "role": "social_proof",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや ranking",
+    "tags": [
+      "ランキング",
+      "順位",
+      "評価"
+    ]
+  },
+  "solution/smartphone_1.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや smartphone",
+    "tags": [
+      "スマホ",
+      "モバイル"
+    ]
+  },
+  "solution/smartphone_2.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや smartphone",
+    "tags": [
+      "スマホ",
+      "モバイル"
+    ]
+  },
+  "solution/smartphone_3.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや smartphone",
+    "tags": [
+      "スマホ",
+      "モバイル"
+    ]
+  },
+  "benefit/success_1.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや success",
+    "tags": [
+      "成功",
+      "達成",
+      "笑顔"
+    ]
+  },
+  "benefit/success_2.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや success",
+    "tags": [
+      "成功",
+      "達成",
+      "笑顔"
+    ]
+  },
+  "benefit/success_3.png": {
+    "role": "benefit",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや success",
+    "tags": [
+      "成功",
+      "達成",
+      "笑顔"
+    ]
+  },
+  "solution/writing_1.png": {
+    "role": "solution",
+    "type": "illustration",
+    "source": "irasutoya",
+    "description": "いらすとや writing",
+    "tags": [
+      "ライティング",
+      "文章",
+      "記事"
+    ]
+  }
+}
